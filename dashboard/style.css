@@ -1,0 +1,27 @@
+:root{font-family:Inter,system-ui,sans-serif;color:#102835;background:#eef3f3;line-height:1.5}
+*{box-sizing:border-box}
+body{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;padding:1rem max(1.25rem,calc((100vw - 72rem)/2));background:#102835;color:#e1eeee;gap:1rem}
+.brand{font-size:1.4rem;font-weight:800;text-decoration:none;color:white}.brand span{color:#72e2c6}
+.eyebrow{font-size:.72rem;letter-spacing:.12em}
+main,footer{max-width:74.5rem;margin:auto;padding:1.25rem}
+.intro{display:flex;gap:1rem;justify-content:space-between;align-items:center;margin-top:1.4rem}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;letter-spacing:-.055em;margin:0}
+h2{font-size:1.05rem;margin:0}p{margin:.4rem 0 1rem;color:#476169}
+button{background:#145f56;border:0;border-radius:.6rem;padding:.75rem 1rem;color:white;font:inherit;white-space:nowrap;cursor:pointer}
+button:disabled{opacity:.65;cursor:wait}
+#status{background:#dcebe9;padding:.6rem .9rem;border-radius:.5rem;margin:1rem 0}
+.metrics,.grid{display:grid;gap:1rem;margin-top:1rem}
+.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+article{padding:1.25rem;border:1px solid #d6e2e3;background:white;border-radius:.85rem}
+.metrics strong{display:block;font-size:2rem;letter-spacing:-.04em;margin-top:.3rem}
+.wide{grid-column:1/-1}
+.bar-row{display:grid;grid-template-columns:minmax(6rem,1fr) minmax(3rem,2fr) 4rem;align-items:center;gap:.65rem;margin:.85rem 0;font-size:.87rem}
+.bar-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.track{background:#e3ecee;border-radius:4px;height:.8rem;overflow:hidden}
+.fill{display:block;height:100%;background:#178070;border-radius:4px}
+canvas{display:block;width:100%;height:230px}
+.months{display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.78rem;color:#476169;padding:0;list-style:none}
+footer{font-size:.85rem;color:#476169}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.intro{align-items:flex-start;flex-direction:column}.metrics article{padding:.65rem}.metrics h2{font-size:.78rem}.metrics strong{font-size:1.35rem}.eyebrow{font-size:.6rem}}

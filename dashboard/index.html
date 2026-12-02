@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BranchPulse | Banking Operations</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/dashboard.js" defer></script>
+</head>
+<body>
+<header><a href="/" class="brand">Branch<span>Pulse</span></a><span class="eyebrow">BANKING OPERATIONS</span></header>
+<main>
+<section class="intro">
+  <div><h1>Transaction analytics</h1><p>Compare branch workload and track changes in transaction volume.</p></div>
+  <button id="refresh" type="button">Refresh data</button>
+</section>
+<p id="status" role="status">Loading analytics…</p>
+<div id="report" hidden>
+  <section class="metrics" aria-label="Transaction summary">
+    <article><h2>Total transactions</h2><strong id="total"></strong></article>
+    <article><h2>Branches</h2><strong id="branches"></strong></article>
+    <article><h2>Success rate</h2><strong id="success"></strong></article>
+  </section>
+  <section class="grid" aria-label="Transaction charts">
+    <article><h2>Transactions by branch</h2><p>All transaction statuses</p><div id="ranking"></div></article>
+    <article><h2>Monthly transaction trend</h2><p>Transaction count by calendar month</p><div id="trend"></div></article>
+    <article class="wide"><h2>Share of total transactions</h2><p>Each branch’s percentage of all transactions</p><div id="share"></div></article>
+  </section>
+</div>
+</main>
+<footer>BranchPulse · Foundations of Data Engineering</footer>
+</body>
+</html>

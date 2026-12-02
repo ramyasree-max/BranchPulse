@@ -1,0 +1,5 @@
+row_number,reason
+1202,invalid amount
+1203,unknown branch
+1204,invalid date
+1205,invalid processing duration
